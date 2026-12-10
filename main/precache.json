@@ -1,0 +1,85 @@
+{
+ "build": "main-a9ff7776a7c3",
+ "files": [
+  {
+   "path": "app.js",
+   "sha256": "3f03208955f67e102b41b0996725084868c14df7b2376b4caa4595bc155dfbf6",
+   "size": 12624
+  },
+  {
+   "path": "bridge.js",
+   "sha256": "851f47255ef95dd190123c731e55a541bdac1796da89edc5a5cb5d8edcbc8fc3",
+   "size": 1457
+  },
+  {
+   "path": "config.json",
+   "sha256": "21d1ae90fda25a7026f911ffdddf5593debe1d34471b55988dc72be72e870dc7",
+   "size": 120
+  },
+  {
+   "path": "core.zip",
+   "sha256": "76a96a903e8f1fb19fa55f17f2b3567b0ab1bfd1d9f2589f3c0dd99f89ca583e",
+   "size": 27044
+  },
+  {
+   "path": "icon-192.png",
+   "sha256": "10e61c231b5bd467ea9df68d93973abb30da31fe6f0308d039d1830e99c6e831",
+   "size": 993
+  },
+  {
+   "path": "icon-512.png",
+   "sha256": "b10e4fcc683d8bb646533e623562adeeb144d30ffcf79cf8dbeef4c239e9ae03",
+   "size": 2898
+  },
+  {
+   "path": "index.html",
+   "sha256": "539bd7f618c9534f8cbd127bddde007fc82628771dcb2575b1e1d0c710950661",
+   "size": 936
+  },
+  {
+   "path": "manifest.webmanifest",
+   "sha256": "dcffd25418693d8614af7f21c7f83d140baf2be5df48f3d9979a8e5d91ecb2ff",
+   "size": 431
+  },
+  {
+   "path": "methods.json",
+   "sha256": "821e6c68c989edadb6517a50f6640a06fa5d2df6de2fd2defea538d0fe9ce259",
+   "size": 49678
+  },
+  {
+   "path": "pyodide/pyodide-lock.json",
+   "sha256": "5dc2fc119108bc148c7457dc86e7675b5c87e1cafd420b9c34c1eaef7b36c010",
+   "size": 119077
+  },
+  {
+   "path": "pyodide/pyodide.asm.mjs",
+   "sha256": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972",
+   "size": 1250259
+  },
+  {
+   "path": "pyodide/pyodide.asm.wasm",
+   "sha256": "e14d49ceca9b4a0e274ea918f3a898de2d3880b6e5573a6cfe1a2267ecc70329",
+   "size": 9597892
+  },
+  {
+   "path": "pyodide/pyodide.mjs",
+   "sha256": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70",
+   "size": 17758
+  },
+  {
+   "path": "pyodide/python_stdlib.zip",
+   "sha256": "2bd3394a145bfbbe5bbc9d9d6ab9136abbb986c6fef6c142b3a2962227aa5c28",
+   "size": 2545550
+  },
+  {
+   "path": "styles.css",
+   "sha256": "490b8991089237fd048a610a5ff1509704f2b75e180d9c2b17e1176fa966c12e",
+   "size": 2573
+  },
+  {
+   "path": "worker.js",
+   "sha256": "6e12ff8735100c732597c905686368f90d70ef14e65f662a90f96d74b8b222f6",
+   "size": 2425
+  }
+ ]
+}

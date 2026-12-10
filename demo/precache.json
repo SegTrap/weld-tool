@@ -1,0 +1,95 @@
+{
+ "build": "demo-087a248bfe56",
+ "files": [
+  {
+   "path": "app.js",
+   "sha256": "3f03208955f67e102b41b0996725084868c14df7b2376b4caa4595bc155dfbf6",
+   "size": 12624
+  },
+  {
+   "path": "bridge.js",
+   "sha256": "851f47255ef95dd190123c731e55a541bdac1796da89edc5a5cb5d8edcbc8fc3",
+   "size": 1457
+  },
+  {
+   "path": "config.json",
+   "sha256": "16197c0ffce652e87f7ff2e92e5315ecd168f1104f2b5e87167b7e567d1ce8c1",
+   "size": 120
+  },
+  {
+   "path": "core.zip",
+   "sha256": "013a47a761579747f0cda97e6a3d383fc4ce2326cad7edec2873749180476fab",
+   "size": 29108
+  },
+  {
+   "path": "demo.js",
+   "sha256": "1de7f54245ab65c7ed1aae997497bef52d79cb9cc54069691a46d0f9164dde4b",
+   "size": 2418
+  },
+  {
+   "path": "examples.json",
+   "sha256": "dee190bd7e175023fa703eddf41995e59b68ac89a6195551145206db7a5de58c",
+   "size": 43199
+  },
+  {
+   "path": "icon-192.png",
+   "sha256": "6d334216d07b2bbbb45971550c8f60449e7056a565fc698548840653d753eb6c",
+   "size": 991
+  },
+  {
+   "path": "icon-512.png",
+   "sha256": "af4c5049c2e3dfa1c04eb140a6f04a00e9df9ce4e8a57d631bb5f895237e7179",
+   "size": 2893
+  },
+  {
+   "path": "index.html",
+   "sha256": "0168e5097e1c0c2b14aa587aeba12d20e13fde657e5023d2c47b1a5b4207400d",
+   "size": 922
+  },
+  {
+   "path": "manifest.webmanifest",
+   "sha256": "43e6e4ce8f64c9cf7bb2cd24cef1a93b04c91f9dd8f665cb8a749421d298b130",
+   "size": 433
+  },
+  {
+   "path": "methods.json",
+   "sha256": "821e6c68c989edadb6517a50f6640a06fa5d2df6de2fd2defea538d0fe9ce259",
+   "size": 49678
+  },
+  {
+   "path": "pyodide/pyodide-lock.json",
+   "sha256": "5dc2fc119108bc148c7457dc86e7675b5c87e1cafd420b9c34c1eaef7b36c010",
+   "size": 119077
+  },
+  {
+   "path": "pyodide/pyodide.asm.mjs",
+   "sha256": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972",
+   "size": 1250259
+  },
+  {
+   "path": "pyodide/pyodide.asm.wasm",
+   "sha256": "e14d49ceca9b4a0e274ea918f3a898de2d3880b6e5573a6cfe1a2267ecc70329",
+   "size": 9597892
+  },
+  {
+   "path": "pyodide/pyodide.mjs",
+   "sha256": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70",
+   "size": 17758
+  },
+  {
+   "path": "pyodide/python_stdlib.zip",
+   "sha256": "2bd3394a145bfbbe5bbc9d9d6ab9136abbb986c6fef6c142b3a2962227aa5c28",
+   "size": 2545550
+  },
+  {
+   "path": "styles.css",
+   "sha256": "490b8991089237fd048a610a5ff1509704f2b75e180d9c2b17e1176fa966c12e",
+   "size": 2573
+  },
+  {
+   "path": "worker.js",
+   "sha256": "6e12ff8735100c732597c905686368f90d70ef14e65f662a90f96d74b8b222f6",
+   "size": 2425
+  }
+ ]
+}
